@@ -12,7 +12,7 @@ A computational analysis of repeat expansion disorders — disease-causing tande
   - `plot_results.py` — generates summary figures from the processed scores
 - **`04_figures/`** — Generated figures (G4 propensity across repeat lengths, GC content by locus).
 
-Manuscript drafts are kept locally under `05_manuscript/` (not tracked in this repo — see `.gitignore`) while under active editing ahead of NHSJS submission.
+
 
 ## Pipeline
 
