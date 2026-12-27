@@ -1,0 +1,16 @@
+Paper_ID,DOI_Verified,Model_System,Specific_Finding,Target_Section,Source_URL,Access_Notes
+Ramakrishnan_2024_StatPearls,Verify PDF,Clinical overview,Current clinical thresholds and classification of TNR disorders,1. Intro / 3.1.1 / 3.1.3,https://www.ncbi.nlm.nih.gov/books/,Free NCBI Bookshelf (OA)
+STRchive_Database,Verify PDF,Open Database,Curated tandem repeat disease database for auditing Table 1 pathogenic cutoffs,Table 1 / 2.3,https://pmc.ncbi.nlm.nih.gov/articles/PMC11938676/,Open Access (PMC / strchive.org)
+Verkerk_1991_Cell,Verify PDF,Human genetics,Discovery of FMR1 CGG repeat expansion causing Fragile X syndrome,1. Intro / 3.1.3,https://doi.org/10.1016/0092-8674(91)90397-H,Open Archive (Cell)
+Pandolfo_2008_JNeurol,Verify PDF,Clinical review,"Friedreich's ataxia GAA repeat, autosomal recessive inheritance, frataxin loss",3.1.3 / Table 1,https://doi.org/10.1007/s00415-008-5002-3,Open Access (Springer)
+DeJesus-Hernandez_2011_Neuron,Verify PDF,Human genetics,Simultaneous discovery of C9orf72 GGGGCC repeat in 9p-linked FTD/ALS,1. Intro / 3.2.1,https://doi.org/10.1016/j.neuron.2011.09.011,Free PMC / Open Archive
+Renton_2011_Neuron,Verify PDF,Human genetics,Companion discovery paper of C9orf72 HRE in ALS-FTD,1. Intro / 3.2.1,https://doi.org/10.1016/j.neuron.2011.09.010,Free PMC / Open Archive
+Iacoangeli_2019_ActaNeuropathol,Verify PDF,Project MinE WGS,C9orf72 intermediate expansions (24-30 repeats) associated with ALS,3.2.1 / Table 1,https://eprints.whiterose.ac.uk/id/eprint/149847/1/C9orf72%20intermediate%20expansions%20of%2024-30%20repeats%20are%20associated%20with%20ALS.pdf,Open Access (White Rose PDF)
+Geng_Cai_2024_FrontMolNeuro,Verify PDF,Review,"Tripartite C9orf72 HRE mechanisms: haploinsufficiency, RNA foci, DPRs",3.2.1 / 3.2.2,https://doi.org/10.3389/fnmol.2024.1342110,Open Access (Frontiers)
+Ash_2013_Neuron,Verify PDF,Human / Models,RAN translation of C9orf72 produces DPR proteins,3.2.2 / 3.3,https://doi.org/10.1016/j.neuron.2013.02.004,Free PMC / Open Archive
+Raguseo_2023_NatCommun,Verify PDF,Biophysics / iPSC,Protein-free GGGGCC RNA phase-separated condensates via G4s,3.2.2,https://doi.org/10.1038/s41467-023-40521-1,Open Access (Nature Comms)
+Kempthorne_2025_NatCommun,Verify PDF,In vitro / In vivo CRISPR-CasRx,Dual-targeting CRISPR-CasRx reduces C9orf72 sense and antisense repeat RNAs,3.2.4 / 4.4,https://doi.org/10.1038/s41467-024-55550-x,Open Access (Nature Comms)
+Mangiarini_1996_Cell,Verify PDF,R6/2 mouse,Original generation and phenotype of R6/2 HD exon-1 transgenic mouse,3.3.1,https://doi.org/10.1016/S0092-8674(00)81369-0,Open Archive (Cell)
+PolyGA_KnockIn_2026_BrainCommun,Verify PDF,Knock-in mouse,C9orf72 poly(GA)400 knock-in mice exhibit mild rotarod and proteomic changes,3.3.1,https://digital.csic.es/bitstream/10261/441073/1/C9orf72.pdf,Open Access (CSIC PDF)
+Khristich_Mirkin_2020_JBC,Verify PDF,Review,Mechanisms of repeat-mediated genome instability and replication stalling,3.3.3,https://doi.org/10.1074/jbc.REV119.009677,Open Access (JBC / PMC)
+Ramesh_2026_PMC,Verify PDF,ML / Methylation,LASSO ML DNA methylation predictor for pathogenic C9orf72 repeat expansion alleles,4.5 Future Directions (Optional),https://pmc.ncbi.nlm.nih.gov/articles/PMC12552990/,Open Access (PMC)
