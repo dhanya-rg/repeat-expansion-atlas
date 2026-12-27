@@ -1,4 +1,5 @@
-# Repeat Expansion Atlas: A Comparative Review of Tandem Nucleotide Repeat and Hexanucleotide Repeat Expansion Disorders
+# From CAG in HTT to GGGGCC in C9orf72: Integrating Curated Clinical Thresholds with Computational Secondary-Structure Propensity
+
 
 *Draft — compiled from `01_literature/reading_log.csv`, `02_data/processed/repeat_stability_scores.csv`, and `04_figures/`.*
 
@@ -75,3 +76,24 @@ Together these two loci illustrate a general principle of this disease class: th
 **Emerging epigenetic and ML-based screening.** Independent of repeat sizing itself, DNA methylation at the *C9orf72* locus offers a second, orthogonal signal for carrier status. Ramesh et al. found eight CpG sites within *C9orf72* significantly hypermethylated in pathogenic-expansion carriers and trained a LASSO logistic-regression classifier on a subset of nine CpGs that reached 98.6% mean accuracy and, when applied blindly to an independent cohort of 2,458 subjects, correctly flagged all four true carriers (confirmed by repeat-primed PCR) with zero false positives among 17 randomly selected controls (`Ramesh_2026_PMC`). Because this approach uses standard genome-wide methylation arrays rather than specialized repeat-sizing assays, it points toward a practical path for opportunistically screening large existing epidemiological and psychiatric cohorts for *C9orf72* carriers — including the bipolar-disorder cohort in which the method was validated — without requiring every sample to be re-run through dedicated repeat-expansion PCR or long-read sequencing.
 
 Taken together, the five-locus computational comparison and six-paper literature review in this atlas suggest that progress on repeat expansion disorders will come less from any single new assay and more from triangulating three complementary signals that are individually imperfect: locus-specific size thresholds that are still being refined by large meta-analyses (§4, *C9orf72*); direct biophysical/structural characterization of the repeat sequence itself (§3.2–3.3, GC content and G-quadruplex propensity); and orthogonal molecular biomarkers such as DNA methylation that can scale to population-level screening (§4, Ramesh et al.).
+
+## 5. Limitations
+
+Three methodological constraints bound the interpretations in this atlas:
+
+1. **Sliding-window saturation in G4 scoring.** In `score_g4.py`, the 25 bp sliding window becomes fully saturated by a single homogeneous repeat motif well below 10 repeat copies. Consequently, `Max_G4_Score` reflects motif-intrinsic G-quadruplex propensity rather than length-dependent escalation in instability, and should not be interpreted as evidence that longer expansions carry identical biophysical risk.
+2. **Uninterrupted synthetic sequences.** All modeled sequences are pure, uninterrupted canonical tracts. In patient genomes, sequence interruptions (such as `CCG` or `CAT` interruptions) can substantially modify repeat instability, penetrance, and age of onset (Hiatt et al., 2025).
+3. **Open-access primary-source scope.** To ensure full verifiability and reproducibility without institutional paywalls, the literature anchor is restricted to six open-access primary and database sources.
+
+## 6. Reproducibility & AI Disclosure
+
+All synthetic scoring scripts (`03_scripts/score_g4.py`), plotting code (`03_scripts/plot_results.py`), processed outputs (`02_data/processed/repeat_stability_scores.csv`), and high-resolution figures (`04_figures/`) are maintained in the project repository (`github.com/dhanya-rg`) alongside the audited STRchive snapshot (`02_data/raw/STRchive-loci.json`). **AI Disclosure:** Large language model tools were used to assist with Python code scaffolding, directory organization, and draft editing. All primary-source PDF selection, reading, verification, script execution, data auditing, and final scientific synthesis were conducted by the author.
+
+## 7. References
+
+1. Ash, P. E. A., Bieniek, K. F., Gendron, T. F., Caulfield, T., Lin, W.-L., DeJesus-Hernandez, M., et al. (2013). Unconventional translation of *C9ORF72* GGGGCC expansion generates insoluble polypeptides specific to c9FTD/ALS. *Neuron*, 77(4), 639–646. https://doi.org/10.1016/j.neuron.2013.02.004
+2. DeJesus-Hernandez, M., Mackenzie, I. R., Boeve, B. F., Boxer, A. L., Baker, M., Rutherford, N. J., et al. (2011). Expanded GGGGCC hexanucleotide repeat in noncoding region of *C9ORF72* causes chromosome 9p-linked FTD and ALS. *Neuron*, 72(2), 245–256. https://doi.org/10.1016/j.neuron.2011.09.011
+3. Hiatt, L., Weisburd, B., Dolzhenko, E., Rubinetti, V., Avvaru, A. K., VanNoy, G. E., et al. (2025). STRchive: a dynamic resource detailing population-level and locus-specific insights at tandem repeat disease loci. *Genome Medicine*, 17(1), 29. https://doi.org/10.1186/s13073-025-01454-4
+4. Iacoangeli, A., Al Khleifat, A., Jones, A. R., Sproviero, W., Shatunov, A., Opie-Martin, S., et al. (2019). *C9orf72* intermediate expansions of 24–30 repeats are associated with ALS. *Acta Neuropathologica Communications*, 7(1), 115. https://doi.org/10.1186/s40478-019-0724-4
+5. Mangiarini, L., Sathasivam, K., Seller, M., Cozens, B., Harper, A., Hetherington, C., et al. (1996). Exon 1 of the *HD* gene with an expanded CAG repeat is sufficient to cause a progressive neurological phenotype in transgenic mice. *Cell*, 87(3), 493–506. https://doi.org/10.1016/S0092-8674(00)81369-0
+6. Ramesh, N., Evans, A., Wojta, K., Yang, Z., Boks, M. P., Kahn, R. S., et al. (2026). Accurate DNA methylation predictor for *C9orf72* repeat expansion alleles in the pathogenic range. *Human Genetics and Genomics Advances*, 7(1), 100522. https://doi.org/10.1016/j.xhgg.2025.100522
